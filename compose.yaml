@@ -1,18 +1,14 @@
 version: '3'
 services:
   backend:
-    build:
-      context: backend
-      dockerfile: Dockerfile
+    image: ghcr.io/tarun-sri-sai/yoga-classes:backend-latest
     ports:
       - "5000:5000"
     depends_on:
       - frontend
 
   frontend:
-    build:
-      context: frontend
-      dockerfile: Dockerfile
+    image: ghcr.io/tarun-sri-sai/yoga-classes:frontend-latest
     ports:
       - "3000:3000"
 
